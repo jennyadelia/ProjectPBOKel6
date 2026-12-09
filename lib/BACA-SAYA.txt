@@ -1,0 +1,5 @@
+Taruh file MySQL Connector/J di folder ini, lalu ganti namanya menjadi:
+
+    mysql-connector-j.jar
+
+Download: https://dev.mysql.com/downloads/connector/j/  (pilih "Platform Independent", ambil file .jar di dalam zip)
